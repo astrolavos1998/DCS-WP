@@ -2,13 +2,13 @@
 
 [English](#english) | [Ελληνικά](#ελληνικά)
 
-![WM and the aircraft it supports / Το WM και τα αεροσκάφη που υποστηρίζει](WM_9.2_parousiasi.png)
+![WM and the aircraft it supports / Το WM και τα αεροσκάφη που υποστηρίζει](WM_9.6.png)
 
 ## English
 
 WM enters waypoints into your aircraft automatically in DCS World. It takes points from the F10 map or from a mission file and presses the cockpit buttons for you.
 
-**Version:** 9.2 | **System:** Windows, DCS World | **Languages:** Greek, English
+**Version:** 9.6 | **System:** Windows, DCS World | **Languages:** Greek, English
 
 WM starts in Greek. Click **EN** at the top right to switch to English.
 
@@ -19,7 +19,7 @@ WM starts in Greek. Click **EN** at the top right to switch to English.
 - Detects which aircraft you are flying and enters the waypoints with one button.
 - Lets you change the name, order, coordinates and elevation.
 - Saves and loads lists as `.txt`, so you can share them.
-- Sits on top of DCS and hides with Ctrl+S.
+- Sits on top of DCS and hides with Scroll Lock, or with any key or joystick button you choose.
 
 ### Aircraft
 
@@ -40,7 +40,7 @@ Automatic entry has been checked in simulation, not in every aircraft inside DCS
 
 ### Installation
 
-1. Put `WM_9.2.exe` in a folder of its own.
+1. Put `WM_9.6.exe` in a folder of its own.
 2. Copy `WM_Export.lua` to `Saved Games\DCS\Scripts` or `Saved Games\DCS.openbeta\Scripts`.
 3. Open `Export.lua` in the same folder. If it does not exist, create it.
 4. Add this line at the end of it:
@@ -62,13 +62,15 @@ DCS must run in borderless or windowed mode, otherwise WM does not show on top o
 
 Note that on the F-16 it overwrites the STPTs from 1 onwards, and on the C-130J it replaces the whole flight plan. On the A-7E, first turn NAV COMPUTER to PWR.
 
-Full details are in the [manual (in Greek)](WM_9.2_Egxeiridio.pdf).
+To change the show/hide key, click **⌨ Scroll Lock** in the top bar of WM and press the key you want, on its own or with Ctrl, Alt or Shift, or a joystick button. Esc cancels. Pick a key that DCS does not use, because the press reaches the game too.
+
+Full details are in the [manual (English and Greek)](WM_9.6_Manual.pdf).
 
 ### If something does not work
 
 - **No reply from DCS:** unpause, check the line in `Export.lua` and restart the mission.
 - **COPY not found:** press COPY once by hand. This is also needed when you change screen resolution.
-- **Ctrl+S does nothing:** if DCS runs as administrator, run WM as administrator too.
+- **The show/hide key does nothing:** if DCS runs as administrator, run WM as administrator too.
 - **A point does not enter the list:** see `wm_debug.log` next to the exe.
 
 ### Running from source
@@ -77,7 +79,7 @@ You need Python 3 on Windows.
 
 ```bat
 python -m pip install pyperclip pillow keyboard
-python WM_9.2.py
+python WM_9.6.py
 ```
 
 To build the exe, run `build_WM_exe.bat`.
@@ -88,8 +90,7 @@ WM talks to DCS only inside your own computer, over UDP ports 15471 and 15472.
 
 © 2026 =GR= Astr0, LOCK-ON GREECE.
 
-The button codes are mainly based on DCS-BIOS. WM is an independent project and is not affiliated with Eagle Dynamics.
-Use of the application is at your own risk.
+The button codes are mainly based on DCS-BIOS. WM is an independent project and is not affiliated with Eagle Dynamics. Use of the application is at your own risk.
 
 ---
 
@@ -97,7 +98,7 @@ Use of the application is at your own risk.
 
 Το WM περνάει αυτόματα waypoints στο αεροσκάφος σου μέσα στο DCS World. Παίρνει σημεία από τον χάρτη F10 ή από αρχείο mission και πατάει μόνο του τα κουμπιά του cockpit.
 
-**Έκδοση:** 9.2 | **Σύστημα:** Windows, DCS World | **Γλώσσες:** Ελληνικά, Αγγλικά
+**Έκδοση:** 9.6 | **Σύστημα:** Windows, DCS World | **Γλώσσες:** Ελληνικά, Αγγλικά
 
 ### Τι κάνει
 
@@ -106,7 +107,7 @@ Use of the application is at your own risk.
 - Αναγνωρίζει ποιο αεροσκάφος πετάς και γράφει τα waypoints με ένα κουμπί.
 - Σου επιτρέπει να αλλάξεις όνομα, σειρά, συντεταγμένες και υψόμετρο.
 - Αποθηκεύει και φορτώνει λίστες σε `.txt`, για να τις μοιράζεσαι.
-- Εμφανίζεται πάνω από το DCS και κρύβεται με Ctrl+S.
+- Εμφανίζεται πάνω από το DCS και κρύβεται με Scroll Lock ή με όποιο πλήκτρο ή κουμπί joystick ορίσεις.
 
 ### Αεροσκάφη
 
@@ -127,7 +128,7 @@ Use of the application is at your own risk.
 
 ### Εγκατάσταση
 
-1. Βάλε το `WM_9.2.exe` σε έναν δικό του φάκελο.
+1. Βάλε το `WM_9.6.exe` σε έναν δικό του φάκελο.
 2. Αντέγραψε το `WM_Export.lua` στον φάκελο `Saved Games\DCS\Scripts` ή `Saved Games\DCS.openbeta\Scripts`.
 3. Άνοιξε το `Export.lua` στον ίδιο φάκελο. Αν δεν υπάρχει, φτιάξε το.
 4. Πρόσθεσε αυτή τη γραμμή στο τέλος του:
@@ -149,13 +150,15 @@ local wm_ok, wm_err = pcall(dofile, lfs.writedir().."Scripts\\WM_Export.lua")
 
 Πρόσεξε ότι στο F-16 γράφει πάνω στα STPT από το 1 και στο C-130J αντικαθιστά όλο το flight plan. Στο A-7E γύρνα πρώτα το NAV COMPUTER στο PWR.
 
-Όλες οι λεπτομέρειες είναι στο [εγχειρίδιο](WM_9.2_Egxeiridio.pdf).
+Για να αλλάξεις το πλήκτρο εμφάνισης, πάτα **⌨ Scroll Lock** στην πάνω μπάρα του WM και μετά το πλήκτρο που θέλεις, μόνο του ή με Ctrl, Alt ή Shift, ή ένα κουμπί joystick. Με Esc ακυρώνεις. Διάλεξε πλήκτρο που δεν χρησιμοποιεί το DCS, γιατί το πάτημα φτάνει και στο παιχνίδι.
+
+Όλες οι λεπτομέρειες είναι στο [εγχειρίδιο](WM_9.6_Manual.pdf).
 
 ### Αν κάτι δεν δουλεύει
 
 - **Καμία απάντηση από DCS:** βγες από το pause, έλεγξε τη γραμμή στο `Export.lua` και ξεκίνα πάλι το mission.
 - **Δεν βρήκα το COPY:** πάτα το COPY μία φορά με το χέρι. Χρειάζεται και όταν αλλάζεις ανάλυση οθόνης.
-- **Το Ctrl+S δεν κάνει τίποτα:** αν το DCS τρέχει ως διαχειριστής, τρέξε και το WM ως διαχειριστής.
+- **Το πλήκτρο εμφάνισης δεν κάνει τίποτα:** αν το DCS τρέχει ως διαχειριστής, τρέξε και το WM ως διαχειριστής.
 - **Ένα σημείο δεν μπαίνει στη λίστα:** δες το `wm_debug.log` δίπλα στο exe.
 
 ### Εκτέλεση από τον κώδικα
@@ -164,7 +167,7 @@ local wm_ok, wm_err = pcall(dofile, lfs.writedir().."Scripts\\WM_Export.lua")
 
 ```bat
 python -m pip install pyperclip pillow keyboard
-python WM_9.2.py
+python WM_9.6.py
 ```
 
 Για να φτιάξεις το exe, τρέξε το `build_WM_exe.bat`.
@@ -175,5 +178,4 @@ python WM_9.2.py
 
 © 2026 =GR= Astr0, LOCK-ON GREECE.
 
-Οι κωδικοί των κουμπιών βασίζονται κυρίως στο DCS-BIOS. Το WM είναι ανεξάρτητο έργο και δεν συνδέεται με την Eagle Dynamics.
-Η χρήση της εφαρμογής γίνεται με δική σας ευθύνη.
+Οι κωδικοί των κουμπιών βασίζονται κυρίως στο DCS-BIOS. Το WM είναι ανεξάρτητο έργο και δεν συνδέεται με την Eagle Dynamics. Η χρήση της εφαρμογής γίνεται με δική σας ευθύνη.
