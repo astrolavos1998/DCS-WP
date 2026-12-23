@@ -1,4 +1,4 @@
-# WM – Waypoints Manager
+# DCS-WM (Waypoints Manager)
 
 [English](#english) | [Ελληνικά](#ελληνικά)
 
